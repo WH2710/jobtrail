@@ -16,7 +16,7 @@ and performed on a separate working branch.
 
 ## 2. Branch Naming Convention
 
-Format: <type>/<jira-key>-<short-description>
+Format: `<type>/<jira-key>-<short-description>`
 
 | Prefix | Purpose |
 |---|---|
@@ -42,7 +42,7 @@ Jira ticket keys must remain uppercase.
 
 JobTrail follows Conventional Commits.
 
-Format: <type>(<scope>): <description> (<jira-key>)
+Format: `<type>(<scope>): <description> (<jira-key>)`
 
 The scope is optional.
 
