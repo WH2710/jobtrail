@@ -24,3 +24,4 @@ Currently under development.
 ## Documentation
 
 - [Project Requirements](docs/requirements.md)
+- [Contributing Guidelines](CONTRIBUTING.md)
