@@ -25,3 +25,56 @@ Currently under development.
 
 - [Project Requirements](docs/requirements.md)
 - [Contributing Guidelines](CONTRIBUTING.md)
+
+## Project Structure
+
+```text
+jobtrail/
+├── apps/
+│   ├── frontend/       # Next.js frontend
+│   └── backend/        # Express.js backend
+├── packages/
+│   └── shared/         # Shared types, schemas and utilities
+├── docs/               # Project documentation
+├── .gitignore
+├── CONTRIBUTING.md
+├── package.json
+├── pnpm-lock.yaml
+├── pnpm-workspace.yaml
+└── README.md
+```
+
+## Prerequisites
+
+- Node.js >= 22.13.1
+- pnpm 12.31.0
+- Git
+
+## Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/WH2710/jobtrail.git
+cd jobtrail
+```
+
+Install workspace dependencies:
+
+```bash
+pnpm install
+```
+
+Verify workspace packages:
+
+```bash
+pnpm -r list --depth -1
+```
+
+## Workspace Packages
+
+| Package | Purpose |
+|---|---|
+| @jobtrail/frontend | Frontend web application |
+| @jobtrail/backend | Backend REST API |
+| @jobtrail/shared | Shared types, schemas and utilities
