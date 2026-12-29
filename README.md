@@ -1,4 +1,3 @@
-
 # JobTrail
 
 A full-stack job application management platform designed
@@ -46,7 +45,7 @@ jobtrail/
 
 ## Prerequisites
 
-- Node.js >= 22.13.1
+- Node.js >= 22.18.0
 - pnpm 12.31.0
 - Git
 
@@ -73,8 +72,8 @@ pnpm -r list --depth -1
 
 ## Workspace Packages
 
-| Package | Purpose |
-|---|---|
-| @jobtrail/frontend | Frontend web application |
-| @jobtrail/backend | Backend REST API |
-| @jobtrail/shared | Shared types, schemas and utilities
+| Package            | Purpose                             |
+| ------------------ | ----------------------------------- |
+| @jobtrail/frontend | Frontend web application            |
+| @jobtrail/backend  | Backend REST API                    |
+| @jobtrail/shared   | Shared types, schemas and utilities |

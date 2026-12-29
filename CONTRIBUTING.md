@@ -18,16 +18,16 @@ and performed on a separate working branch.
 
 Format: `<type>/<jira-key>-<short-description>`
 
-| Prefix | Purpose |
-|---|---|
-| feat/ | New functionality |
-| fix/ | Bug fixes |
-| docs/ | Documentation |
-| refactor/ | Code restructuring |
-| test/ | Automated testing |
-| chore/ | Maintenance |
-| ci/ | CI/CD configuration |
-| build/ | Build configuration |
+| Prefix    | Purpose             |
+| --------- | ------------------- |
+| feat/     | New functionality   |
+| fix/      | Bug fixes           |
+| docs/     | Documentation       |
+| refactor/ | Code restructuring  |
+| test/     | Automated testing   |
+| chore/    | Maintenance         |
+| ci/       | CI/CD configuration |
+| build/    | Build configuration |
 
 Examples:
 
@@ -87,8 +87,8 @@ different purposes and should be referenced separately.
 
 ## 7. Jira Automation
 
-| GitHub Event | Jira Transition |
-|---|---|
-| Branch created | To Do → In Progress |
+| GitHub Event         | Jira Transition         |
+| -------------------- | ----------------------- |
+| Branch created       | To Do → In Progress     |
 | Pull request created | In Progress → In Review |
-| Pull request merged | In Review → Done |
+| Pull request merged  | In Review → Done        |
