@@ -24,6 +24,7 @@ Currently under development.
 
 - [Project Requirements](docs/requirements.md)
 - [Contributing Guidelines](CONTRIBUTING.md)
+- [Environment Configuration](docs/environment.md)
 
 ## Project Structure
 
